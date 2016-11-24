@@ -1,6 +1,6 @@
 # VisualSubSync-Enhanced
 The Visualsubsync enhanced version
-[aaa](screeenshots)
+
 The natural enhanced extension of the awesome ToffParis project at https://sourceforge.net/projects/visualsubsync/ developed 
 for italiansubs.net  community (no traslation, the whole project is in English).
 
