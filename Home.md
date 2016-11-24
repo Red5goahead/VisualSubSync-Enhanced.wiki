@@ -17,3 +17,5 @@ Starting from release 1.0.2.3 the english, french and german dictionaries are in
 now it support Thesaurus (MyThes format)
 
 * [Screenshots](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/Screenshot)
+
+[qq](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/The-QuickShift-and-ResynchTool)
