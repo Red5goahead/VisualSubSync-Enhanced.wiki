@@ -18,4 +18,4 @@ now it support Thesaurus (MyThes format)
 
 * [Screenshots](Screenshots)
 
-* [The QuickShift and ResynchTool](
+* [The QuickShift and ResynchTool](The QuickShift and ResynchTool)
