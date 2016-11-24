@@ -16,4 +16,4 @@ improved subtitles quality and much more...
 Starting from release 1.0.2.3 the english, french and german dictionaries are included into setup and 
 now it support Thesaurus (MyThes format)
 
-* [aa](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/Screenshot)
+* [Screenshots](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/Screenshot)
