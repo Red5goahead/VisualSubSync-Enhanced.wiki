@@ -1,3 +1,5 @@
+[back to home...](Home)
+
 courtesy by Nixxo
 # ***The QuickShift and ResynchTool***
 # **Preliminary info**
