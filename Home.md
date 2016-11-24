@@ -16,8 +16,6 @@ improved subtitles quality and much more...
 Starting from release 1.0.2.3 the english, french and german dictionaries are included into setup and 
 now it support Thesaurus (MyThes format)
 
-[Arbitrary Link Text](Screenshots)
+* [Screenshots](Screenshots)
 
-* [Screenshots](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/Screenshot)
-
-* [The QuickShift and ResynchTool](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/The-QuickShift-and-ResynchTool)
+* [The QuickShift and ResynchTool](
