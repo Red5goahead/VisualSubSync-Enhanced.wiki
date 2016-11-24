@@ -18,4 +18,4 @@ now it support Thesaurus (MyThes format)
 
 * [Screenshots](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/Screenshot)
 
-[The QuickShift and ResynchTool](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/The-QuickShift-and-ResynchTool)
+* [The QuickShift and ResynchTool](https://github.com/Red5goahead/VisualSubSync-Enhanced/wiki/The-QuickShift-and-ResynchTool)
