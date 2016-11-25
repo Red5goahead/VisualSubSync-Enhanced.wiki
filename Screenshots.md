@@ -1,4 +1,4 @@
-[back to home...](Home)
+[back to Wiki home...](Home)
 
 **The main screen**
 
