@@ -1,4 +1,4 @@
-[back to home...](Home)
+[back to Wiki home...](Home)
 
 courtesy by Nixxo
 # ***The QuickShift and ResynchTool***
