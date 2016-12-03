@@ -18,7 +18,7 @@ Now I click the Create new project button (B), and I get to the Extract WAV dial
 
 ![](http://i.imgur.com/LZYuPGK.png)
 
-If our video file as several audio stream we can select one in the Stream to extract combo box
+If our video file as several audio stream we can select one in the Stream to extract combo box (visible only when multiple audio tracks are embedded)
 
 For the WAV extraction we have 3 different choices
 In the 3 cases a peak file will be created. A peak file contain a highly reduced resolution version of the WAV file, which is used to display the audio form. Using the WAV file directly will be too slow, it will require to process a too large amount of data.
