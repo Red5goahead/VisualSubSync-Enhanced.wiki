@@ -59,3 +59,10 @@ First, I zoom a bit using mouse wheel up and go to start of the audio stream usi
 
 ###Error checking
 
+Some time later…. Ouff I've finished typing all the text.
+Lets's use the error checking function now, it's available from the menu Edit>Error checking>Check errors.
+
+![](http://i.imgur.com/CkUyRu6.png)
+
+![](http://i.imgur.com/eAluuWhm.png)
+
