@@ -66,3 +66,16 @@ Lets's use the error checking function now, it's available from the menu Edit>Er
 
 ![](http://i.imgur.com/eAluuWhm.png)
 
+Different types of error are reported, 4 at the moment:
+Overlapping : An error is detected when the subtitle overlap on next subtitle.
+Too short display time : An error is detected when the number of Char/s is strictly superior to a specified value.
+Too long display time : An error is detected when the number of Char/s is strictly inferior to a specified value.
+Too long line : An error is detected when the line length in a subtitle is strictly superior to a specified value.
+You can configure this in the preferences. Edit>Preferences…
+Double clicking on a line will place you on the subtitle with the error.
+
+When most of the error are corrected we should have pretty good subtitles.
+
+***
+
+_original tutorials here http://www.visualsubsync.org/tutorials/making-transcript_
