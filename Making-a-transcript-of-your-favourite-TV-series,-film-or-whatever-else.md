@@ -37,7 +37,7 @@ Finally we are ready to start the real work, this is the main window:
 The interface can be divided in 5 different parts:
 
 1. the WAV display
-2. (2) the playback panel
+2. the playback panel
 3. controls for listening, and information about WAV display
 4. the subtitle edition, with the number of characters by line in the left part and the subtitle text in the right part
 5. the subtitle list
