@@ -27,3 +27,10 @@ The Simple extraction option will just decompress the audio stream without any m
 I advise to use the last option Convert to reduce file size, it will create a WAV in a little reduced resolution but keeping enough quality to have a still comfortable listening.
 
 Ok, now we are set, I now click the Extract button (C) and we just have to wait now, extraction will take few seconds
+
+# The main window
+
+# Adding subtitles
+
+# Error checking
+
