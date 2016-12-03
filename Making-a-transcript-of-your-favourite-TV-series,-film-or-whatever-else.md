@@ -3,7 +3,7 @@
 Requirements:
 
 VisualSubSync Enhanced installed
-A multimedia file you want to make a subtitle for. VisualSubSync Enhnced work using Lav codec so open most of containers and audio /video format supported by Ffmpeg
+A multimedia file you want to make a subtitle for. VisualSubSync Enhnced work using Lav codec so it's compatible with most of containers and audio /video format supported by Ffmpeg
 
 # Creating the project
 
