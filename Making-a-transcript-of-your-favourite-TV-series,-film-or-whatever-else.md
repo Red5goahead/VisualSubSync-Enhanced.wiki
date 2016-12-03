@@ -5,7 +5,7 @@ Requirements:
 VisualSubSync Enhanced installed
 A multimedia file you want to make a subtitle for. VisualSubSync Enhnced work using Lav codec so it's compatible with most of containers and audio /video format supported by Ffmpeg
 
-### Creating the project
+###Creating the project
 
 Here we go, let's start VisualSubSync and choose in the menu File>New Project…
 I use the little browse button (A) to select my video. Once it's done I get this screen:
@@ -28,7 +28,7 @@ I advise to use the last option Convert to reduce file size, it will create a WA
 
 Ok, now we are set, I now click the Extract button (C) and we just have to wait now, extraction will take few seconds
 
-# The main window
+###The main window
 
 Finally we are ready to start the real work, this is the main window:
 
@@ -48,7 +48,8 @@ An important thing to remember is the shortcut used to control the WAV display p
 * Faster left/right panning: shift key + middle button mouse press + mouse left/right.
 * Selection: mouse left click.
 * Expanding selection : shift key + mouse left click.
-# Adding subtitles
 
-# Error checking
+###Adding subtitles
+
+###Error checking
 
