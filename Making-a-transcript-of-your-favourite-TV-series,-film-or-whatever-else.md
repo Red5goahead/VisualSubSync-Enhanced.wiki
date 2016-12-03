@@ -7,3 +7,23 @@ A multimedia file you want to make a subtitle for. VisualSubSync Enhnced work us
 
 # Creating the project
 
+Here we go, let's start VisualSubSync and choose in the menu File>New Project…
+I use the little browse button (A) to select my video. Once it's done I get this screen:
+
+![](http://i.imgur.com/W8Hm4oB.png)
+
+For the Audio WAV form choose I keep Peek file checked so the peak will be extracted at the next step.
+The 3 last fields (Subtitle, VO/other reference file and project file) are automatically pre-filled, I keep them like that.
+Now I click the Create new project button (B), and I get to the Extract WAV dialog below:
+
+![](http://i.imgur.com/LZYuPGK.png)
+
+If our video file as several audio stream we can select one in the Stream to extract combo box
+
+For the WAV extraction we have 3 different choices
+In the 3 cases a peak file will be created. A peak file contain a highly reduced resolution version of the WAV file, which is used to display the audio form. Using the WAV file directly will be too slow, it will require to process a too large amount of data.
+If you choose Only create peak file the video file will be used for audio preview so no more space will be required on your HD, but it's less efficient for audio preview, you will have a little start delay for example.
+The Simple extraction option will just decompress the audio stream without any modification, so it can create quite big files.
+I advise to use the last option Convert to reduce file size, it will create a WAV in a little reduced resolution but keeping enough quality to have a still comfortable listening.
+
+Ok, now we are set, I now click the Extract button (C) and we just have to wait now, extraction will take few seconds
