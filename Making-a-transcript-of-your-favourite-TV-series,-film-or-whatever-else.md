@@ -30,6 +30,24 @@ Ok, now we are set, I now click the Extract button (C) and we just have to wait 
 
 # The main window
 
+Finally we are ready to start the real work, this is the main window:
+
+![](http://i.imgur.com/UOnuT6x.png)
+
+The interface can be divided in 4 different parts:
+(1) the WAV display
+(2) the playback panel
+(3) controls for listening, and information about WAV display
+(4) the subtitle edition, with the number of characters by line in the left part and the subtitle text in the right part
+(5) the subtitle list
+
+An important thing to remember is the shortcut used to control the WAV display part:
+
+* Zoom-in/out centered on mouse cursor position: mouse wheel up/down.
+* Left/right panning: middle button mouse press + mouse left/right.
+* Faster left/right panning: shift key + middle button mouse press + mouse left/right.
+* Selection: mouse left click.
+* Expanding selection : shift key + mouse left click.
 # Adding subtitles
 
 # Error checking
