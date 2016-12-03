@@ -52,5 +52,10 @@ An important thing to remember is the shortcut used to control the WAV display p
 
 ###Adding subtitles
 
+Ok, let's add a subtitle now.
+First, I zoom a bit using mouse wheel up and go to start of the audio stream using the little grey scrollbar, then I start playing using the play button or F1. I select a part of the WAV display using mouse left click and to check that I have the right part I press F1 again to listen to the audio. I readjust the selection keeping the shift key pressed and left clicking in the WAV display part. Once I'm satisfied I right click in the WAV display part and select Add subtitles (1)
+
+![](http://i.imgur.com/sZaCorA.png)
+
 ###Error checking
 
