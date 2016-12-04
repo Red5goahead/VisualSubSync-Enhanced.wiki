@@ -24,6 +24,18 @@ Then we select the matching text in the text pipe. (2.)
 
 ![](http://i.imgur.com/14PHTZe.png)
 
-Finally we right click in the text pipe and choose Add text from pipe
+Finally we right click in the text pipe and choose Add subtitlefrom pipe
 
 ![](http://i.imgur.com/JJYhSFe.png)
+
+As you see the subtitle has been added, and we see it with the same color in both the WAV display and the text pipe.
+
+![](http://i.imgur.com/TfY0RYs.png)
+
+When you add a subtitle from the text pipe you have different options :
+
+Auto-colorize text : the text is colorized with the same color as in the WAV display.
+Auto-delete text : the text is deleted from the text pipe.
+Auto-delete all text before : the text and all the text above is deleted from the text pipe. The last option can be very usefull to work quickly as this way the text is automatically scrolled.
+
+Something else important to notice is that VisualSubSync works on a copy of the transcript saved at the same place as the project. The script is saved under the name projectname.vssscript
