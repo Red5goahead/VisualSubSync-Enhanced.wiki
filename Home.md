@@ -19,3 +19,5 @@ now it support Thesaurus (MyThes format)
 * [Screenshots](Screenshots)
 
 * [The QuickShift and ResynchTool](The QuickShift and ResynchTool)
+
+* [Making a transcript of your favourite TV series, film or whatever else](Making a transcript of your favourite TV series, film or whatever else)
