@@ -39,3 +39,7 @@ Auto-delete text : the text is deleted from the text pipe.
 Auto-delete all text before : the text and all the text above is deleted from the text pipe. The last option can be very usefull to work quickly as this way the text is automatically scrolled.
 
 Something else important to notice is that VisualSubSync works on a copy of the transcript saved at the same place as the project. The script is saved under the name projectname.vssscript
+
+***
+
+original tutorial is here http://www.visualsubsync.org/tutorials/synchro-transcript
