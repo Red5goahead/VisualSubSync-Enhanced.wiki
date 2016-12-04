@@ -28,7 +28,7 @@ Finally we right click in the text pipe and choose Add subtitlefrom pipe
 
 ![](http://i.imgur.com/JJYhSFe.png)
 
-As you see the subtitle has been added, and we see it with the same color in both the WAV display and the text pipe.
+As you see the subtitle has been added, and it will be it with the same color in both the WAV display and the text pipe is you choosed the Auto-colorize text option
 
 ![](http://i.imgur.com/TfY0RYs.png)
 
