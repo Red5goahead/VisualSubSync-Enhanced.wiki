@@ -78,4 +78,4 @@ When most of the error are corrected we should have pretty good subtitles.
 
 ***
 
-_original tutorials here http://www.visualsubsync.org/tutorials/making-transcript_
+_original tutorial is here http://www.visualsubsync.org/tutorials/making-transcript_
