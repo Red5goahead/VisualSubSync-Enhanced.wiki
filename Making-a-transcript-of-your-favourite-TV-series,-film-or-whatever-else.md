@@ -14,9 +14,14 @@ I use the little browse button (A) to select my video. Once it's done I get this
 
 For the Audio WAV form choose I keep Peek file checked so the peak will be extracted at the next step.
 The 3 last fields (Subtitle, VO/other reference file and project file) are automatically pre-filled, I keep them like that.
-Now I click the Create new project button (B), and I get to the Extract WAV dialog below:
 
 ![](http://i.imgur.com/LZYuPGK.png)
+
+You can do some kinds of conversions also, before create project. Sometimes the container might be corrupted and not compatibile with the extraction process. Convert the source with an elementary audio could be useful. Select from the list the quick operation and click on the right button to start the quick process (FFmpeg shall be involved)
+
+![](http://i.imgur.com/VtzvDnH.png)
+
+Now I click the Create new project button (B), and I get to the Extract WAV dialog below:
 
 If our video file as several audio stream we can select one in the Stream to extract combo box (visible only when multiple audio tracks are embedded)
 
