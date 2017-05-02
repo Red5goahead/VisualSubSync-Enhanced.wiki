@@ -1,0 +1,1 @@
+Please, read the privacy policy [here](http://myapppolicy.com/app/visualsubsync_enhanced)
