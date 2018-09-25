@@ -23,3 +23,5 @@ now it support Thesaurus (MyThes format)
 * [Making a transcript of your favourite TV series, film or whatever else](Making-a-transcript-of-your-favourite-TV-series,-film-or-whatever-else)
 
 * [Sync a transcript](Sync-a-transcript)
+
+For further questions use [Telegram](t.me/red5goahead)
