@@ -24,4 +24,4 @@ now it support Thesaurus (MyThes format)
 
 * [Sync a transcript](Sync-a-transcript)
 
-For further questions use [Telegram](t.me/red5goahead)
+For further questions use [Telegram](https://t.me/red5goahead)
